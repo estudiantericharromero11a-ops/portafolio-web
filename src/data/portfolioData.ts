@@ -34,7 +34,7 @@ export interface CompetencyPillar {
   id: string;
   title: string;
   description: string;
-  icon: 'dns' | 'cloud_circle' | 'database' | 'network_check';
+  icon: 'dns' | 'cloud_circle' | 'database' | 'network_check' | 'hardware';
   iconColor: 'primary' | 'secondary' | 'tertiary';
   skills: SkillItem[];
   footerKey: string;
@@ -85,7 +85,7 @@ export const PROFILE = {
   role: 'Desarrollador Web & Analista de Datos',
   specialization: 'Especialista en Soluciones Digitales',
   summary:
-    'Apasionado del ecosistema digital, enfocado en crear soluciones funcionales desde el desarrollo web hasta el análisis de datos. Cuento con dominio en tecnologías frontend y backend (React, JavaScript, Python, HTML5/CSS), bases de datos relacionales (PostgreSQL, Supabase, Neon) y despliegue en la nube (Vercel). Además, integro análisis de negocios con Power BI, automatización con Inteligencia Artificial (modelos locales con Ollama y herramientas en la nube) y creación de contenido multimedia (DaVinci Resolve, Figma). Busco oportunidades donde pueda aportar versatilidad técnica y resolver retos reales.',
+    'Apasionado del ecosistema digital, enfocado en crear soluciones funcionales desde el desarrollo web hasta el análisis de datos. Cuento con dominio en tecnologías frontend y backend (React, JavaScript, Python, HTML5/CSS), bases de datos relacionales (PostgreSQL, Supabase, Neon) y despliegue en la nube (Vercel). Además, integro análisis de negocios con Power BI, automatización con Inteligencia Artificial (modelos locales con Ollama y herramientas en la nube) y creación de contenido multimedia (DaVinci Resolve, Figma). También tengo conocimientos en ensamble y componentes de PC, mantenimiento preventivo e instalación de sistemas operativos y programas.',
   email: 'romero1704p@gmail.com',
   phone: '+57 3116976597',
   photoUrl: '/richar-profile.jpg',
@@ -301,6 +301,41 @@ export const COMPETENCY_PILLARS: CompetencyPillar[] = [
     footerKey: 'ÁREA',
     footerValue: 'Diseño + multimedia',
     footerValueColor: 'tertiary',
+  },
+  {
+    id: 'hardware',
+    title: 'Soporte Técnico y Hardware',
+    description:
+      'Ensamble de computadores, mantenimiento preventivo e instalación de sistemas y programas.',
+    icon: 'hardware',
+    iconColor: 'secondary',
+    skills: [
+      {
+        name: 'Ensamble de PC',
+        highlight: 'secondary',
+        detail: 'Conocimientos en montaje de computadores y selección de componentes compatibles.',
+      },
+      {
+        name: 'Componentes de PC',
+        detail: 'Identificación y conocimiento de los componentes de un computador.',
+      },
+      {
+        name: 'Mantenimiento preventivo',
+        highlight: 'primary',
+        detail: 'Limpieza y tareas preventivas para el cuidado de computadores.',
+      },
+      {
+        name: 'Sistemas operativos',
+        detail: 'Instalación y configuración de sistemas operativos.',
+      },
+      {
+        name: 'Instalación de programas',
+        detail: 'Instalación y configuración de programas de uso general.',
+      },
+    ],
+    footerKey: 'ÁREA',
+    footerValue: 'Soporte + hardware',
+    footerValueColor: 'secondary',
   },
 ];
 

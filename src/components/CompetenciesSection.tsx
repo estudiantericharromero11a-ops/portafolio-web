@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ArrowRight, Cloud, Database, Network, Server, X } from 'lucide-react';
+import { ArrowRight, Cloud, Cpu, Database, Network, Server, X } from 'lucide-react';
 import { COMPETENCY_PILLARS, SkillItem } from '../data/portfolioData';
 
 interface CompetenciesSectionProps {
@@ -13,6 +13,7 @@ const pillarIconMap = {
   cloud_circle: Cloud,
   database: Database,
   network_check: Network,
+  hardware: Cpu,
 };
 
 const iconColorMap = {
@@ -56,13 +57,13 @@ export const CompetenciesSection: React.FC<CompetenciesSectionProps> = ({
           </h2>
         </div>
         <p className="max-w-3xl text-left text-base text-on-surface-variant">
-          Desarrollo web, análisis de datos, soluciones cloud, inteligencia artificial y
-          contenido multimedia.
+          Desarrollo web, datos, inteligencia artificial, contenido multimedia y soporte
+          técnico de computadores.
         </p>
       </div>
 
       {/* 4 Pillars Bento Grid */}
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-5 gap-4">
         {COMPETENCY_PILLARS.map((pillar) => {
           const IconComponent = pillarIconMap[pillar.icon];
           return (
