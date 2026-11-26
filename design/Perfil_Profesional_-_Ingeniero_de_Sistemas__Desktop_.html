@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>DevSys // Alex Rivera - Systems Engineer</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "inverse-surface": "#dfe2ee", "surface-dim": "#0f131c", "tertiary": "#7bd0ff", "on-tertiary": "#00354a", "surface-container-high": "#262a33", "primary": "#89ceff", "on-secondary-fixed-variant": "#005236", "on-error-container": "#ffdad6", "surface-variant": "#31353e", "error": "#ffb4ab", "primary-fixed": "#c9e6ff", "surface-tint": "#89ceff", "surface-container-highest": "#31353e", "on-primary": "#00344d", "background": "#0f131c", "on-primary-fixed": "#001e2f", "on-secondary": "#003824", "inverse-primary": "#006591", "tertiary-fixed-dim": "#7bd0ff", "on-surface": "#dfe2ee", "primary-container": "#0ea5e9", "secondary-fixed": "#6ffbbe", "tertiary-fixed": "#c4e7ff", "on-tertiary-fixed": "#001e2c", "on-error": "#690005", "surface-container-lowest": "#0a0e16", "tertiary-container": "#00a7e0", "on-secondary-container": "#00311f", "secondary-fixed-dim": "#4edea3", "on-surface-variant": "#bec8d2", "error-container": "#93000a", "surface-container": "#1c2028", "outline": "#88929b", "surface-container-low": "#181c24", "on-primary-fixed-variant": "#004c6e", "on-background": "#dfe2ee", "primary-fixed-dim": "#89ceff", "surface": "#0f131c", "on-secondary-fixed": "#002113", "on-primary-container": "#003751", "inverse-on-surface": "#2c3039", "secondary-container": "#00a572", "secondary": "#4edea3", "outline-variant": "#3e4850", "surface-bright": "#353942", "on-tertiary-fixed-variant": "#004c69", "on-tertiary-container": "#00384e" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "space-xl": "2.5rem", "space-xs": "0.25rem", "space-md": "1rem", "gutter-mobile": "1rem", "space-2xl": "4rem", "space-lg": "1.5rem", "margin": "2rem", "gutter": "1.5rem", "space-sm": "0.5rem", "margin-mobile": "1rem" }, "fontFamily": { "mono-badge": [ "JetBrains Mono" ], "headline-lg-mobile": [ "Inter" ], "headline-lg": [ "Inter" ], "mono-code": [ "JetBrains Mono" ], "headline-sm": [ "Inter" ], "display": [ "Inter" ], "body-sm": [ "Inter" ], "headline-md": [ "Inter" ], "body-lg": [ "Inter" ], "body-md": [ "Inter" ], "display-mobile": [ "Inter" ], "mono-metric": [ "JetBrains Mono" ] }, "fontSize": { "mono-badge": [ "0.75rem", { "lineHeight": "1rem", "letterSpacing": "0.05em", "fontWeight": "500" } ], "headline-lg-mobile": [ "1.75rem", { "lineHeight": "1.25", "letterSpacing": "-0.015em", "fontWeight": "700" } ], "headline-lg": [ "2.25rem", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "mono-code": [ "0.875rem", { "lineHeight": "1.5", "letterSpacing": "0em", "fontWeight": "400" } ], "headline-sm": [ "1.25rem", { "lineHeight": "1.4", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "display": [ "3.5rem", { "lineHeight": "1.1", "letterSpacing": "-0.03em", "fontWeight": "800" } ], "body-sm": [ "0.875rem", { "lineHeight": "1.5", "letterSpacing": "0em", "fontWeight": "400" } ], "headline-md": [ "1.5rem", { "lineHeight": "1.3", "letterSpacing": "-0.015em", "fontWeight": "600" } ], "body-lg": [ "1.125rem", { "lineHeight": "1.6", "letterSpacing": "-0.005em", "fontWeight": "400" } ], "body-md": [ "1rem", { "lineHeight": "1.6", "letterSpacing": "0em", "fontWeight": "400" } ], "display-mobile": [ "2.25rem", { "lineHeight": "1.15", "letterSpacing": "-0.025em", "fontWeight": "800" } ], "mono-metric": [ "2rem", { "lineHeight": "1", "letterSpacing": "-0.02em", "fontWeight": "700" } ] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-[1280px] mx-auto px-margin flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-sm"><img alt="DevSys Engineering Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAFp5wF5ijJReSO2zQoKQGohPB5a8aQ6egnXJa5QKrM3UogNjwcUaB8joO3WQZEc0cvoLQTb5WAT6A-LLeHdDrKS_7_W-M6uL9dumXuEQo9xS-IMwXKShbcPOofjMN6R8LTamZIorgU2SajQHBs0KEsMQD8NOH75MBoSysZ-WPMFZgkoFTjQ3mUCpXDN2DcX7hvJ2EA4lOq_Nq0j26A_RH9QEmRcPDr-WJHgZX1xtw"/><a class="flex flex-col" data-path="sobre-mi" href="#"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight leading-none">DevSys</span><span class="font-mono-badge text-mono-badge text-on-surface-variant tracking-wider">ALEX RIVERA // SYS.ARCHITECT</span></a></div><nav class="hidden lg:flex items-center gap-space-xs p-space-xs rounded-xl bg-surface-container-low/60 backdrop-blur-md" data-active-classes="bg-surface-container-high text-primary font-semibold"><a class="px-space-sm py-space-xs rounded-lg font-body-sm text-body-sm text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" data-path="sobre-mi" href="#">Sobre Mí</a><a class="px-space-sm py-space-xs rounded-lg font-body-sm text-body-sm text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" data-path="habilidades-&amp;-stack" href="#">Habilidades &amp; Stack</a><a class="px-space-sm py-space-xs rounded-lg font-body-sm text-body-sm text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" data-path="arquitectura-&amp;-proyectos" href="#">Arquitectura &amp; Proyectos</a><a class="px-space-sm py-space-xs rounded-lg font-body-sm text-body-sm text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" data-path="experiencia" href="#">Experiencia</a><a class="px-space-sm py-space-xs rounded-lg font-body-sm text-body-sm text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" data-path="contacto" href="#">Contacto</a></nav><div class="flex items-center gap-space-md"><a class="inline-flex items-center justify-center gap-space-xs px-space-md py-space-sm rounded-lg bg-primary-container text-on-primary-container font-headline-sm text-body-sm font-semibold hover:bg-primary hover:text-on-primary shadow-[0_0_20px_rgba(14,165,233,0.25)] transition-all duration-200" href="#"><span class="material-symbols-outlined text-base">download</span><span>Descargar CV</span></a><div class="flex items-center pl-space-xs"><img alt="Profile" class="w-8 h-8 rounded-full object-cover shadow-[0_0_0_2px_rgba(137,206,255,0.2)]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3CNGjk1o1AkJ6woUsUN2y9AQzn_YTWoXH2etweVkUtdKadtik0WT-AynLPjZ4Anl9GtqFmipsrxJ_4RcYCw5bLEbNBc5TBc4Ch3FGUcDqjJdRlwYaI2CTa1sCrDf21vwroF6XvomOxf6kHiJfJYkrVCCMdb9fy3Wecd9mSxODKoPI1A00LB5Fp9XB9u0Uu0ZJ_W9_vgTu2SzEMj4aoEaOxwBlArH3bBwfLCv2pYQ"/></div></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-80px)]"><div class="flex flex-col w-full">
+<!-- Top Ambient Glow Field -->
+<div class="relative w-full max-w-[1280px] mx-auto px-margin overflow-hidden">
+<div class="absolute -top-32 left-1/2 -translate-x-1/2 w-[700px] h-[350px] bg-primary/10 rounded-full blur-[120px] pointer-events-none"></div>
+<div class="absolute top-48 -right-24 w-[400px] h-[300px] bg-secondary/10 rounded-full blur-[100px] pointer-events-none"></div>
+<!-- 1. HERO SECTION -->
+<section class="relative pt-space-xl pb-space-2xl flex flex-col gap-space-xl">
+<!-- Status Pill & Breadcrumb Data -->
+<div class="flex flex-wrap items-center justify-between gap-space-md">
+<div class="inline-flex items-center gap-space-xs px-space-md py-1.5 rounded-full bg-surface-container-high/90 shadow-sm backdrop-blur-md">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-secondary"></span>
+</span>
+<span class="font-mono-badge text-mono-badge text-secondary tracking-wide uppercase">
+            Disponible para nuevos retos // Remoto o Híbrido
+          </span>
+</div>
+<div class="hidden sm:flex items-center gap-space-xs font-mono-badge text-mono-badge text-outline">
+<span>LATENCY: 12ms</span>
+<span>•</span>
+<span>REGION: us-east-1</span>
+<span>•</span>
+<span class="text-secondary">HEALTHY</span>
+</div>
+</div>
+<!-- Main Headline + Asymmetric Bio Display -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-start">
+<div class="lg:col-span-8 flex flex-col gap-space-lg">
+<div class="flex flex-col gap-space-xs">
+<span class="font-mono-badge text-mono-badge text-primary uppercase tracking-widest">
+              // ARCHITECTURE PORTFOLIO &amp; PROD TELEMETRY
+            </span>
+<h1 class="font-display text-display text-on-surface tracking-tight leading-[1.05]">
+              Ingeniero de Sistemas <br class="hidden sm:inline"/>
+<span class="text-transparent bg-clip-text bg-gradient-to-r from-primary via-tertiary to-secondary">
+                &amp; Arquitecto Cloud
+              </span>
+</h1>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
+            Especializado en sistemas distribuidos de alta disponibilidad, microservicios tolerantes a fallos, 
+            infraestructura cloud nativa (AWS/GCP) y observabilidad profunda en tiempo real. 
+            Más de 5 años desmantelando cuellos de botella y orquestando arquitecturas críticas resilientes.
+          </p>
+<!-- Interactive Action Buttons -->
+<div class="flex flex-wrap items-center gap-space-md pt-space-xs">
+<a class="inline-flex items-center justify-center gap-space-xs px-space-lg py-space-sm rounded-lg bg-primary-container text-on-primary-container font-headline-sm text-body-sm font-semibold hover:bg-primary transition-all duration-200 shadow-[0_0_24px_rgba(14,165,233,0.35)]" href="#proyectos">
+<span class="material-symbols-outlined text-lg">schema</span>
+<span>Ver Proyectos de Arquitectura</span>
+</a>
+<a class="inline-flex items-center justify-center gap-space-xs px-space-lg py-space-sm rounded-lg bg-surface-container-high text-on-surface font-headline-sm text-body-sm hover:bg-surface-container-highest transition-all duration-150 shadow-sm" href="#">
+<span class="material-symbols-outlined text-lg">description</span>
+<span>Descargar CV Técnico (PDF)</span>
+</a>
+<a class="inline-flex items-center justify-center gap-space-xs px-space-md py-space-sm rounded-lg bg-transparent text-primary font-headline-sm text-body-sm hover:bg-surface-container-low transition-colors" href="#contacto">
+<span class="material-symbols-outlined text-lg">calendar_today</span>
+<span>Agendar Llamada Técnica</span>
+</a>
+</div>
+</div>
+<!-- Terminal Architecture Snapshot Widget -->
+<div class="lg:col-span-4 w-full bg-surface-container-lowest rounded-xl p-space-md shadow-xl flex flex-col gap-space-sm">
+<div class="flex items-center justify-between pb-space-xs bg-surface-container-lowest">
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-error"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-tertiary"></span>
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+</div>
+<span class="font-mono-badge text-mono-badge text-outline">kernel::runtime_diagnostics</span>
+</div>
+<div class="font-mono-code text-body-sm text-on-surface-variant flex flex-col gap-1 leading-relaxed">
+<p class="text-secondary">$ sysctl -a | grep net.ipv4.tcp</p>
+<p class="text-outline">net.ipv4.tcp_tw_reuse = 1</p>
+<p class="text-outline">net.ipv4.tcp_max_syn_backlog = 8192</p>
+<p class="text-secondary mt-1">$ kubectl top nodes -l tier=critical</p>
+<p class="text-on-surface">node-us-east-1a: 42% CPU | 58% MEM [HEALTHY]</p>
+<p class="text-on-surface">node-us-east-1b: 38% CPU | 54% MEM [HEALTHY]</p>
+<div class="mt-2 p-space-xs rounded bg-surface-container flex items-center justify-between text-primary">
+<span class="font-mono-badge text-mono-badge">CLUSTER INGRESS RATE</span>
+<span class="font-mono-badge text-mono-badge font-bold">116.4k rps</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Key Telemetry Metrics Strip -->
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-space-md pt-space-md">
+<div class="bg-surface-container-low p-space-lg rounded-xl flex flex-col gap-space-xs shadow-sm">
+<div class="flex items-center justify-between">
+<span class="font-mono-badge text-mono-badge text-outline uppercase tracking-wider">Disponibilidad SLA</span>
+<span class="material-symbols-outlined text-secondary text-lg">verified</span>
+</div>
+<div class="font-mono-metric text-mono-metric text-on-surface">99.99%</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Uptime gestionado multi-zona</span>
+</div>
+<div class="bg-surface-container-low p-space-lg rounded-xl flex flex-col gap-space-xs shadow-sm">
+<div class="flex items-center justify-between">
+<span class="font-mono-badge text-mono-badge text-outline uppercase tracking-wider">Carga Operativa</span>
+<span class="material-symbols-outlined text-primary text-lg">speed</span>
+</div>
+<div class="font-mono-metric text-mono-metric text-primary">10M+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Requests/día en producción</span>
+</div>
+<div class="bg-surface-container-low p-space-lg rounded-xl flex flex-col gap-space-xs shadow-sm">
+<div class="flex items-center justify-between">
+<span class="font-mono-badge text-mono-badge text-outline uppercase tracking-wider">Eficiencia FinOps</span>
+<span class="material-symbols-outlined text-secondary text-lg">trending_down</span>
+</div>
+<div class="font-mono-metric text-mono-metric text-secondary">-45%</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Costos Cloud optimizados (IaC)</span>
+</div>
+<div class="bg-surface-container-low p-space-lg rounded-xl flex flex-col gap-space-xs shadow-sm">
+<div class="flex items-center justify-between">
+<span class="font-mono-badge text-mono-badge text-outline uppercase tracking-wider">Malla de Servicios</span>
+<span class="material-symbols-outlined text-tertiary text-lg">hub</span>
+</div>
+<div class="font-mono-metric text-mono-metric text-tertiary">15+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Microservicios desplegados en K8s</span>
+</div>
+</div>
+</section>
+<!-- 2. CORE TECHNICAL COMPETENCIES / SYSTEMS ENGINEERING MATRIX -->
+<section class="py-space-2xl flex flex-col gap-space-xl">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<span class="font-mono-badge text-mono-badge text-primary uppercase tracking-wider">
+            CAPABILITY // MATRIX.V3
+          </span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+            Matriz de Competencias Técnicas
+          </h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+          Dominio granular desde syscalls de Linux hasta orquestación cloud distribuida multi-region.
+        </p>
+</div>
+<!-- 4 Pillars Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Pillar 1: Backend & Distributed Systems -->
+<div class="bg-surface-container-low p-space-lg rounded-xl flex flex-col justify-between gap-space-lg shadow-sm hover:bg-surface-container transition-colors">
+<div class="flex flex-col gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">dns</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Backend &amp; Sistemas Distribuidos</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Diseño de APIs concurrentes de ultra baja latencia, IPC vía gRPC y pipelines asíncronos.
+              </p>
+</div>
+<div class="flex flex-wrap gap-1.5 pt-space-xs">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-highest font-mono-badge text-mono-badge text-on-surface">Go (Golang)</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-highest font-mono-badge text-mono-badge text-on-surface">Java / Spring Boot</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-highest font-mono-badge text-mono-badge text-on-surface">Python</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-highest font-mono-badge text-mono-badge text-on-surface">Node.js / NestJS</span>
+<span class="px-space-xs py-0.5 rounded bg-primary-container/20 font-mono-badge text-mono-badge text-primary">gRPC / Protobuf</span>
+<span class="px-space-xs py-0.5 rounded bg-primary-container/20 font-mono-badge text-mono-badge text-primary">Apache Kafka</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-highest font-mono-badge text-mono-badge text-on-surface">RabbitMQ</span>
+</div>
+</div>
+<div class="p-space-xs rounded bg-surface-container-lowest font-mono-badge text-mono-badge text-outline flex justify-between">
+<span>CONCURRENCY MODEL</span>
+<span class="text-secondary">CSP / Goroutines</span>
+</div>
+</div>
+<!-- Pillar 2: Cloud, DevOps & IaC -->
+<div class="bg-surface-container-low p-space-lg rounded-xl flex flex-col justify-between gap-space-lg shadow-sm hover:bg-surface-container transition-colors">
+<div class="flex flex-col gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined">cloud_circle</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Cloud, DevOps &amp; IaC</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Infraestructura declarativa inmutable, pipelines deterministas y gestión integral de clusters.
+              </p>
+</div>
+<div class="flex flex-wrap gap-1.5 pt-space-xs">
+<span class="px-space-xs py-0.5 rounded bg-secondary/10 font-mono-badge text-mono-badge text-secondary">AWS Cloud</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-highest font-mono-badge text-mono-badge text-on-surface">Docker Engine</span>
+<span class="px-space-xs py-0.5 rounded bg-secondary/10 font-mono-badge text-mono-badge text-secondary">Kubernetes (CKA)</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-highest font-mono-badge text-mono-badge text-on-surface">Terraform</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-highest font-mono-badge text-mono-badge text-on-surface">GitHub Actions</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-highest font-mono-badge text-mono-badge text-on-surface">Linux Kernel / eBPF</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-highest font-mono-badge text-mono-badge text-on-surface">Helm Charts</span>
+</div>
+</div>
+<div class="p-space-xs rounded bg-surface-container-lowest font-mono-badge text-mono-badge text-outline flex justify-between">
+<span>IAC COVERAGE</span>
+<span class="text-secondary">100% Deterministic</span>
+</div>
+</div>
+<!-- Pillar 3: Databases & Storage -->
+<div class="bg-surface-container-low p-space-lg rounded-xl flex flex-col justify-between gap-space-lg shadow-sm hover:bg-surface-container transition-colors">
+<div class="flex flex-col gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined">database</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Bases de Datos &amp; Almacenamiento</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Particionamiento de tablas, estrategias de caché multicanal y modelado de datos no relacionales.
+              </p>
+</div>
+<div class="flex flex-wrap gap-1.5 pt-space-xs">
+<span class="px-space-xs py-0.5 rounded bg-tertiary/10 font-mono-badge text-mono-badge text-tertiary">PostgreSQL (Tuning)</span>
+<span class="px-space-xs py-0.5 rounded bg-tertiary/10 font-mono-badge text-mono-badge text-tertiary">Redis (Cluster)</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-highest font-mono-badge text-mono-badge text-on-surface">Elasticsearch</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-highest font-mono-badge text-mono-badge text-on-surface">DynamoDB</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-highest font-mono-badge text-mono-badge text-on-surface">MongoDB</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-highest font-mono-badge text-mono-badge text-on-surface">Index Tuning &amp; EXPLAIN</span>
+</div>
+</div>
+<div class="p-space-xs rounded bg-surface-container-lowest font-mono-badge text-mono-badge text-outline flex justify-between">
+<span>CONSISTENCY TARGET</span>
+<span class="text-tertiary">ACID + Eventual</span>
+</div>
+</div>
+<!-- Pillar 4: Architecture & Reliability -->
+<div class="bg-surface-container-low p-space-lg rounded-xl flex flex-col justify-between gap-space-lg shadow-sm hover:bg-surface-container transition-colors">
+<div class="flex flex-col gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">network_check</span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Arquitectura &amp; Confiabilidad</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Diseño guiado por eventos, resiliencia ante cortes catastróficos y observabilidad unificada.
+              </p>
+</div>
+<div class="flex flex-wrap gap-1.5 pt-space-xs">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-highest font-mono-badge text-mono-badge text-on-surface">Event-Driven Architecture</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-highest font-mono-badge text-mono-badge text-on-surface">Circuit Breakers</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-highest font-mono-badge text-mono-badge text-on-surface">Chaos Engineering</span>
+<span class="px-space-xs py-0.5 rounded bg-primary-container/20 font-mono-badge text-mono-badge text-primary">Prometheus</span>
+<span class="px-space-xs py-0.5 rounded bg-primary-container/20 font-mono-badge text-mono-badge text-primary">Grafana Labs</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-highest font-mono-badge text-mono-badge text-on-surface">OpenTelemetry</span>
+</div>
+</div>
+<div class="p-space-xs rounded bg-surface-container-lowest font-mono-badge text-mono-badge text-outline flex justify-between">
+<span>CHAOS DRILLS</span>
+<span class="text-secondary">Automated CI/Prod</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. FEATURED PROJECTS WITH ARCHITECTURE INSIGHTS -->
+<section class="py-space-2xl flex flex-col gap-space-xl" id="proyectos">
+<div class="flex flex-col gap-space-xs">
+<span class="font-mono-badge text-mono-badge text-primary uppercase tracking-wider">
+          CASE STUDIES // PRODUCTION GRADE
+        </span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+          Proyectos de Arquitectura e Impacto en Producción
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">
+          Sistemas diseñados para escalar sin degradación bajo alta concurrencia transaccional.
+        </p>
+</div>
+<div class="flex flex-col gap-space-xl">
+<!-- Project 1: Financial Settlement Pipeline -->
+<div class="bg-surface-container-low rounded-xl p-space-lg lg:p-space-xl shadow-lg flex flex-col lg:flex-row gap-space-xl">
+<div class="lg:w-7/12 flex flex-col gap-space-md justify-between">
+<div class="flex flex-col gap-space-sm">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="font-mono-badge text-mono-badge text-primary bg-primary/10 px-space-xs py-0.5 rounded">
+                  SYS.01 // FINTECH TRANSACTIONAL
+                </span>
+<span class="font-mono-badge text-mono-badge text-outline">CRITICAL LEVEL: P0</span>
+</div>
+<h3 class="font-headline-lg text-headline-md lg:text-headline-lg text-on-surface">
+                Event-Driven Financial Settlement Pipeline
+              </h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Reingeniería completa del motor de compensación bancaria y clearing transaccional. 
+                Sustitución de batches nocturnos lentos por procesamiento de eventos en streaming desacoplado mediante particiones dinámicas en Apache Kafka y microservicios sin estado en Golang.
+              </p>
+</div>
+<div class="grid grid-cols-3 gap-space-sm py-space-xs bg-surface-container-lowest p-space-md rounded-lg">
+<div class="flex flex-col">
+<span class="font-mono-badge text-mono-badge text-outline uppercase">Volumen Mensual</span>
+<span class="font-mono-metric text-headline-sm lg:text-mono-metric text-on-surface">$50M+ USD</span>
+</div>
+<div class="flex flex-col">
+<span class="font-mono-badge text-mono-badge text-outline uppercase">Reducción Latencia</span>
+<span class="font-mono-metric text-headline-sm lg:text-mono-metric text-secondary">-60% (p99)</span>
+</div>
+<div class="flex flex-col">
+<span class="font-mono-badge text-mono-badge text-outline uppercase">Pérdida Datos</span>
+<span class="font-mono-metric text-headline-sm lg:text-mono-metric text-primary">0.000%</span>
+</div>
+</div>
+<div class="flex flex-wrap items-center justify-between gap-space-md pt-space-xs">
+<div class="flex flex-wrap gap-1.5">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-highest font-mono-badge text-mono-badge text-on-surface">Apache Kafka</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-highest font-mono-badge text-mono-badge text-on-surface">Go (Golang)</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-highest font-mono-badge text-mono-badge text-on-surface">Redis Cluster</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-highest font-mono-badge text-mono-badge text-on-surface">PostgreSQL Particionado</span>
+</div>
+<a class="inline-flex items-center gap-space-xs text-primary font-mono-badge text-mono-badge hover:underline" href="#">
+<span>VER DIAGRAMA DE FLUJO</span>
+<span class="material-symbols-outlined text-base">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Architecture Visual Placeholder & Data Scheme -->
+<div class="lg:w-5/12 flex flex-col gap-space-sm">
+<div class="relative w-full h-56 lg:h-64 rounded-lg overflow-hidden bg-surface-container-high shadow-inner">
+<img class="w-full h-full object-cover opacity-90 hover:scale-105 transition-transform duration-300" data-alt="Technical architectural diagram of a distributed high-throughput financial settlement system, featuring dark server racks, neon cyan glowing data nodes, network topology lines connecting Kafka message brokers, Go worker microservices, and high-performance database clusters in deep oceanic obsidian and cybernetic blue hues" src="https://lh3.googleusercontent.com/aida-public/AB6AXuByyDgT6UbKRA-AvjGMSiov703Nba4fK4SYpLQ7oCeeI8Ft7mEa3QO-5BX5do4MNFJAePh3tX-9hZhVQ3xyUeOqNwVrvBqGNa4UKW6QPHyucVyZeFlrzgzHhlWd_NmrngT6CUrI8YvRAUR-OTUMzwOI7Asepixz4TUhnVqazIZKQ_qAfgYuL-HjOqhpps_hVvsbtzjghESIlXYc_PYCYlYYgRKzaETv4ZN_d6JqNOc"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/80 via-transparent to-transparent pointer-events-none"></div>
+<span class="absolute bottom-3 left-3 font-mono-badge text-mono-badge bg-surface-container-lowest/90 px-space-xs py-0.5 rounded text-primary">
+                DIAGRAMA::TOPOLOGÍA ASÍNCRONA
+              </span>
+</div>
+<!-- Dynamic Vector Sparkline for Throughput -->
+<div class="bg-surface-container-lowest p-space-sm rounded-lg flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-mono-badge text-mono-badge text-outline">STRESS PEAK TEST</span>
+<span class="font-mono-code text-body-sm text-secondary font-bold">28,450 tx/sec sin encolamiento</span>
+</div>
+<svg class="w-24 h-8 text-secondary overflow-visible" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 100 30">
+<path d="M0 25 L20 22 L35 15 L50 20 L65 8 L80 12 L100 2" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>
+</div>
+</div>
+</div>
+<!-- Project 2: Multi-Region Kubernetes Edge Gateway -->
+<div class="bg-surface-container-low rounded-xl p-space-lg lg:p-space-xl shadow-lg flex flex-col lg:flex-row gap-space-xl">
+<div class="lg:w-7/12 flex flex-col gap-space-md justify-between">
+<div class="flex flex-col gap-space-sm">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="font-mono-badge text-mono-badge text-secondary bg-secondary/10 px-space-xs py-0.5 rounded">
+                  SYS.02 // CLOUD INFRASTRUCTURE
+                </span>
+<span class="font-mono-badge text-mono-badge text-outline">GEO-DISTRIBUTED</span>
+</div>
+<h3 class="font-headline-lg text-headline-md lg:text-headline-lg text-on-surface">
+                Multi-Region Kubernetes Edge Gateway
+              </h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Despliegue de malla de ingress perimetral de alta resiliencia sobre AWS EKS con Envoy Proxy. 
+                Enrutamiento global Anycast con conmutación por error automática (&lt;3 segundos) en caso de pérdida de región completa, sincronizado mediante Terraform y GitOps.
+              </p>
+</div>
+<div class="grid grid-cols-3 gap-space-sm py-space-xs bg-surface-container-lowest p-space-md rounded-lg">
+<div class="flex flex-col">
+<span class="font-mono-badge text-mono-badge text-outline uppercase">SLA Garantizado</span>
+<span class="font-mono-metric text-headline-sm lg:text-mono-metric text-secondary">99.995%</span>
+</div>
+<div class="flex flex-col">
+<span class="font-mono-badge text-mono-badge text-outline uppercase">Failover Time</span>
+<span class="font-mono-metric text-headline-sm lg:text-mono-metric text-primary">&lt; 3.2s</span>
+</div>
+<div class="flex flex-col">
+<span class="font-mono-badge text-mono-badge text-outline uppercase">Regiones Sync</span>
+<span class="font-mono-metric text-headline-sm lg:text-mono-metric text-tertiary">3 (US/EU/SA)</span>
+</div>
+</div>
+<div class="flex flex-wrap items-center justify-between gap-space-md pt-space-xs">
+<div class="flex flex-wrap gap-1.5">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-highest font-mono-badge text-mono-badge text-on-surface">Kubernetes</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-highest font-mono-badge text-mono-badge text-on-surface">Envoy Proxy</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-highest font-mono-badge text-mono-badge text-on-surface">AWS Route53 / EKS</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-highest font-mono-badge text-mono-badge text-on-surface">Terraform</span>
+</div>
+<a class="inline-flex items-center gap-space-xs text-primary font-mono-badge text-mono-badge hover:underline" href="#">
+<span>BLUEPRINT DE DESPLIEGUE</span>
+<span class="material-symbols-outlined text-base">arrow_forward</span>
+</a>
+</div>
+</div>
+<div class="lg:w-5/12 flex flex-col gap-space-sm">
+<div class="relative w-full h-56 lg:h-64 rounded-lg overflow-hidden bg-surface-container-high shadow-inner">
+<img class="w-full h-full object-cover opacity-90 hover:scale-105 transition-transform duration-300" data-alt="Futuristic global cloud infrastructure control dashboard showing world map with interconnected edge gateway nodes, low-latency data beams in cyan and emerald hues, server clusters, and Kubernetes pod metrics on a sleek dark terminal user interface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfFuQ2M3IH1mFAMBkfls6_8t1kvp_vASjruFV97oyg-YOuxXdvGfsQhdaQztMh76tSmtrX2MvSgvuzC_McPzmeCqIVEApnpwmjxPgbsIzRVD-uYbEa-YJsaSSmguC428noHNAmZ2CByv8cBgJSUTOLvzKjmBI4oKYLtfcRViFrnWoV600bpPHbzYPYbV-wiWH1S8klnKDHxeLsYi87O-8Nj9jSrQEHEjhqkkY23tU"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/80 via-transparent to-transparent pointer-events-none"></div>
+<span class="absolute bottom-3 left-3 font-mono-badge text-mono-badge bg-surface-container-lowest/90 px-space-xs py-0.5 rounded text-secondary">
+                MAPA::ROUTING_GLOBAL
+              </span>
+</div>
+<div class="bg-surface-container-lowest p-space-sm rounded-lg flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-mono-badge text-mono-badge text-outline">AUTOMATED CANARY HEALTH</span>
+<span class="font-mono-code text-body-sm text-primary font-bold">100% Traffic Automated Promotion</span>
+</div>
+<span class="material-symbols-outlined text-secondary text-2xl">verified_user</span>
+</div>
+</div>
+</div>
+<!-- Project 3: Real-Time Telemetry & Distributed Tracing Engine -->
+<div class="bg-surface-container-low rounded-xl p-space-lg lg:p-space-xl shadow-lg flex flex-col lg:flex-row gap-space-xl">
+<div class="lg:w-7/12 flex flex-col gap-space-md justify-between">
+<div class="flex flex-col gap-space-sm">
+<div class="flex flex-wrap items-center gap-space-xs">
+<span class="font-mono-badge text-mono-badge text-tertiary bg-tertiary/10 px-space-xs py-0.5 rounded">
+                  SYS.03 // OBSERVABILITY &amp; TRACING
+                </span>
+<span class="font-mono-badge text-mono-badge text-outline">DEEP INSIGHT</span>
+</div>
+<h3 class="font-headline-lg text-headline-md lg:text-headline-lg text-on-surface">
+                Real-Time Telemetry &amp; Distributed Tracing Engine
+              </h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Plataforma de observabilidad centralizada basada en OpenTelemetry y almacenamiento columnar ClickHouse. 
+                Capaz de procesar miles de millones de trazas y métricas por segundo sin overhead en tiempo de ejecución en aplicaciones cliente.
+              </p>
+</div>
+<div class="grid grid-cols-3 gap-space-sm py-space-xs bg-surface-container-lowest p-space-md rounded-lg">
+<div class="flex flex-col">
+<span class="font-mono-badge text-mono-badge text-outline uppercase">Ingesta de Trazas</span>
+<span class="font-mono-metric text-headline-sm lg:text-mono-metric text-tertiary">2.4B/día</span>
+</div>
+<div class="flex flex-col">
+<span class="font-mono-badge text-mono-badge text-outline uppercase">MTTR Reducido</span>
+<span class="font-mono-metric text-headline-sm lg:text-mono-metric text-secondary">-75%</span>
+</div>
+<div class="flex flex-col">
+<span class="font-mono-badge text-mono-badge text-outline uppercase">Compresión Storage</span>
+<span class="font-mono-metric text-headline-sm lg:text-mono-metric text-on-surface">12:1 ClickHouse</span>
+</div>
+</div>
+<div class="flex flex-wrap items-center justify-between gap-space-md pt-space-xs">
+<div class="flex flex-wrap gap-1.5">
+<span class="px-space-xs py-0.5 rounded bg-surface-container-highest font-mono-badge text-mono-badge text-on-surface">OpenTelemetry</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-highest font-mono-badge text-mono-badge text-on-surface">Prometheus</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-highest font-mono-badge text-mono-badge text-on-surface">Grafana</span>
+<span class="px-space-xs py-0.5 rounded bg-surface-container-highest font-mono-badge text-mono-badge text-on-surface">ClickHouse</span>
+</div>
+<a class="inline-flex items-center gap-space-xs text-primary font-mono-badge text-mono-badge hover:underline" href="#">
+<span>EXPLORAR STACK OBSERVABILIDAD</span>
+<span class="material-symbols-outlined text-base">arrow_forward</span>
+</a>
+</div>
+</div>
+<div class="lg:w-5/12 flex flex-col gap-space-sm">
+<div class="relative w-full h-56 lg:h-64 rounded-lg overflow-hidden bg-surface-container-high shadow-inner">
+<img class="w-full h-full object-cover opacity-90 hover:scale-105 transition-transform duration-300" data-alt="Dense analytical observability user interface showcasing live Grafana telemetry charts, distributed service dependency graphs, log streams with color-coded severity, and latency flamegraphs in a deep obsidian cybernetic environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuByNgOvKVpAJy7A1mANc-lA_87T2VjrUXqZx-yBU6iyc4GyxInisN0yUWmBuFbegMeAz175tAAFIkeTPsfUDoETndlGJ8i2S6H-C6jVFUU-_JspY4EKGntPPOEXrki72xQfOyDVIQFp9cTr2zXKh_fUV12RH9RKbVOGkWJhfbiQBxIh8Zgp53Qj5upyZbtGDHwc67r6cMO5j7FRCQaaa1YLtc3V-bKNALidUzDbieg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/80 via-transparent to-transparent pointer-events-none"></div>
+<span class="absolute bottom-3 left-3 font-mono-badge text-mono-badge bg-surface-container-lowest/90 px-space-xs py-0.5 rounded text-tertiary">
+                GRAFANA::FLAMEGRAPH
+              </span>
+</div>
+<div class="bg-surface-container-lowest p-space-sm rounded-lg flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-mono-badge text-mono-badge text-outline">TRACE SAMPLING RATIO</span>
+<span class="font-mono-code text-body-sm text-secondary font-bold">Adaptive (100% on Errors)</span>
+</div>
+<span class="material-symbols-outlined text-tertiary text-2xl">monitoring</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. PROFESSIONAL EXPERIENCE & SYSTEM MILESTONES -->
+<section class="py-space-2xl flex flex-col gap-space-xl">
+<div class="flex flex-col gap-space-xs">
+<span class="font-mono-badge text-mono-badge text-primary uppercase tracking-wider">
+          TIMELINE // PROVEN TRACK RECORD
+        </span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+          Experiencia Profesional &amp; Hitos de Ingeniería
+        </h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl">
+<!-- Roles List (8 Cols) -->
+<div class="lg:col-span-8 flex flex-col gap-space-lg">
+<!-- Role 1 -->
+<div class="relative pl-6 before:content-[''] before:absolute before:left-0 before:top-2 before:bottom-0 before:w-0.5 before:bg-surface-container-highest">
+<span class="absolute left-[-5px] top-1.5 w-3 h-3 rounded-full bg-primary ring-4 ring-surface"></span>
+<div class="bg-surface-container-low p-space-lg rounded-xl flex flex-col gap-space-sm shadow-sm">
+<div class="flex flex-wrap items-center justify-between gap-space-xs">
+<div class="flex flex-col">
+<h3 class="font-headline-md text-headline-md text-on-surface">Senior Systems &amp; Backend Engineer</h3>
+<span class="font-mono-badge text-mono-badge text-primary">CloudScale Technologies</span>
+</div>
+<span class="font-mono-badge text-mono-badge text-secondary bg-secondary/10 px-space-sm py-1 rounded">
+                  2022 — PRESENTE
+                </span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Liderazgo del comité de arquitectura para modernización de infraestructura. 
+                Dirección en la transición hacia microservicios en Go/Kubernetes y orquestación de pipelines de despliegue zero-downtime.
+              </p>
+<ul class="flex flex-col gap-1.5 pt-space-xs font-body-sm text-body-sm text-on-surface-variant">
+<li class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-primary text-base mt-0.5">check_circle</span>
+<span>Optimización de bases de datos que permitió absorber un incremento del 300% de tráfico estacional sin escalar capacidad de hardware.</span>
+</li>
+<li class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-primary text-base mt-0.5">check_circle</span>
+<span>Implementación de políticas de auto-remediación ante picos con KEDA y Kubernetes HPA basado en colas Kafka.</span>
+</li>
+</ul>
+</div>
+</div>
+<!-- Role 2 -->
+<div class="relative pl-6 before:content-[''] before:absolute before:left-0 before:top-2 before:bottom-0 before:w-0.5 before:bg-surface-container-highest">
+<span class="absolute left-[-5px] top-1.5 w-3 h-3 rounded-full bg-surface-container-highest ring-4 ring-surface"></span>
+<div class="bg-surface-container-low p-space-lg rounded-xl flex flex-col gap-space-sm shadow-sm">
+<div class="flex flex-wrap items-center justify-between gap-space-xs">
+<div class="flex flex-col">
+<h3 class="font-headline-md text-headline-md text-on-surface">Cloud Infrastructure &amp; Software Engineer</h3>
+<span class="font-mono-badge text-mono-badge text-primary">FinTech Core</span>
+</div>
+<span class="font-mono-badge text-mono-badge text-outline bg-surface-container-highest px-space-sm py-1 rounded">
+                  2020 — 2022
+                </span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Diseño y automatización de la topología de red y microservicios críticos bajo estrictas regulaciones financieras PCI-DSS.
+              </p>
+<ul class="flex flex-col gap-1.5 pt-space-xs font-body-sm text-body-sm text-on-surface-variant">
+<li class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-primary text-base mt-0.5">check_circle</span>
+<span>Migración integral de servidores on-premise obsoletos a clusters administrados AWS EKS mediante Terraform.</span>
+</li>
+<li class="flex items-start gap-space-xs">
+<span class="material-symbols-outlined text-primary text-base mt-0.5">check_circle</span>
+<span>Creación de librerías compartidas de telemetría interna y autenticación mTLS para servicios backend.</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Certifications & Academia (4 Cols) -->
+<div class="lg:col-span-4 flex flex-col gap-space-md">
+<div class="bg-surface-container-low p-space-lg rounded-xl flex flex-col gap-space-md shadow-sm">
+<div class="flex items-center gap-space-xs text-primary">
+<span class="material-symbols-outlined">school</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Formación Académica</h3>
+</div>
+<div class="flex flex-col gap-1">
+<span class="font-headline-sm text-body-lg text-on-surface font-semibold">Grado en Ingeniería de Sistemas</span>
+<span class="font-mono-badge text-mono-badge text-primary">Universidad Politécnica // Mención Sistemas Distribuidos</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant pt-1">
+                Tesis en algoritmos de consenso y particionamiento distribuido. Graduado con honores.
+              </p>
+</div>
+</div>
+<div class="bg-surface-container-low p-space-lg rounded-xl flex flex-col gap-space-md shadow-sm">
+<div class="flex items-center gap-space-xs text-secondary">
+<span class="material-symbols-outlined">workspace_premium</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Certificaciones Clave</h3>
+</div>
+<div class="flex flex-col gap-space-sm">
+<div class="p-space-sm rounded-lg bg-surface-container flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-headline-sm text-body-sm font-semibold text-on-surface">AWS Solutions Architect Pro</span>
+<span class="font-mono-badge text-mono-badge text-outline">ID: AWS-PSA-9941</span>
+</div>
+<span class="font-mono-badge text-mono-badge text-secondary font-bold">VERIFIED</span>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-headline-sm text-body-sm font-semibold text-on-surface">CKA: Certified K8s Administrator</span>
+<span class="font-mono-badge text-mono-badge text-outline">Linux Foundation / CNCF</span>
+</div>
+<span class="font-mono-badge text-mono-badge text-secondary font-bold">ACTIVE</span>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-headline-sm text-body-sm font-semibold text-on-surface">HashiCorp Terraform Associate</span>
+<span class="font-mono-badge text-mono-badge text-outline">Infrastructure as Code</span>
+</div>
+<span class="font-mono-badge text-mono-badge text-secondary font-bold">VERIFIED</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. SYSTEMS PHILOSOPHY & CONTACT / HIRE ME BANNER -->
+<section class="py-space-2xl" id="contacto">
+<div class="w-full bg-surface-container-low rounded-2xl p-space-lg lg:p-space-2xl shadow-2xl relative overflow-hidden">
+<!-- Background Decorative Cyber Lines -->
+<div class="absolute -right-20 -bottom-20 w-80 h-80 bg-primary/10 rounded-full blur-[90px] pointer-events-none"></div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center relative z-10">
+<div class="lg:col-span-7 flex flex-col gap-space-md">
+<span class="font-mono-badge text-mono-badge text-secondary uppercase tracking-widest">
+              // ENGINEERING ETHOS &amp; PROTOCOL
+            </span>
+<h2 class="font-display text-headline-lg lg:text-display text-on-surface leading-tight">
+              Diseñemos infraestructuras que resistan la prueba del tráfico masivo.
+            </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+              Mi filosofía se basa en simplicidad operativa, desacoplamiento estricto, 
+              determinismo en despliegues y sistemas que no despiertan ingenieros a las 3:00 AM.
+            </p>
+<div class="flex flex-wrap items-center gap-space-md pt-space-xs">
+<a class="inline-flex items-center gap-space-xs px-space-lg py-space-sm rounded-lg bg-primary-container text-on-primary-container font-headline-sm text-body-sm font-semibold hover:bg-primary transition-all shadow-[0_0_20px_rgba(14,165,233,0.3)]" href="mailto:contact@devsys.io">
+<span class="material-symbols-outlined text-lg">mail</span>
+<span>contact@devsys.io</span>
+</a>
+<button class="inline-flex items-center gap-space-xs px-space-md py-space-sm rounded-lg bg-surface-container-highest text-on-surface font-mono-badge text-mono-badge hover:bg-surface-bright transition-colors" onclick="navigator.clipboard.writeText('contact@devsys.io'); document.getElementById('copied-badge').classList.remove('hidden'); setTimeout(()=&gt;document.getElementById('copied-badge').classList.add('hidden'), 2000)">
+<span class="material-symbols-outlined text-base">content_copy</span>
+<span>Copiar Correo</span>
+</button>
+<span class="hidden font-mono-badge text-mono-badge text-secondary" id="copied-badge">¡Copiado al portapapeles!</span>
+</div>
+</div>
+<!-- Direct Channel Connect Box -->
+<div class="lg:col-span-5 bg-surface-container-lowest p-space-lg rounded-xl flex flex-col gap-space-md shadow-xl">
+<div class="flex items-center justify-between pb-space-xs">
+<span class="font-mono-badge text-mono-badge text-primary uppercase">INICIAR CONEXIÓN DIRECTA</span>
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<a class="flex items-center justify-between p-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors text-on-surface" href="https://linkedin.com" rel="noopener noreferrer" target="_blank">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary">share</span>
+<span class="font-headline-sm text-body-sm font-medium">LinkedIn Network</span>
+</div>
+<span class="font-mono-badge text-mono-badge text-outline">/in/alex-rivera-sys</span>
+</a>
+<a class="flex items-center justify-between p-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors text-on-surface" href="https://github.com" rel="noopener noreferrer" target="_blank">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary">terminal</span>
+<span class="font-headline-sm text-body-sm font-medium">GitHub Repos</span>
+</div>
+<span class="font-mono-badge text-mono-badge text-outline">@alexrivera-arch</span>
+</a>
+<a class="flex items-center justify-between p-space-sm rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors text-on-surface" href="#">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-tertiary">event_available</span>
+<span class="font-headline-sm text-body-sm font-medium">Cal.com (30m Tech Talk)</span>
+</div>
+<span class="font-mono-badge text-mono-badge text-tertiary font-semibold">AGENDAR CITA</span>
+</a>
+</div>
+<div class="pt-space-xs font-mono-badge text-mono-badge text-outline text-center">
+              ZONA HORARIA: UTC-5 (EST) // DISPONIBILIDAD GLOBAL
+            </div>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div></main><footer class="w-full bg-surface-container-lowest mt-space-2xl py-space-xl shadow-[0_-1px_12px_rgba(0,0,0,0.15)]"><div class="max-w-[1280px] mx-auto px-margin flex flex-col gap-space-xl"><div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-space-lg"><div class="flex flex-col gap-space-xs"><div class="flex items-center gap-space-sm"><img alt="DevSys Engineering Logo" class="h-6 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAFp5wF5ijJReSO2zQoKQGohPB5a8aQ6egnXJa5QKrM3UogNjwcUaB8joO3WQZEc0cvoLQTb5WAT6A-LLeHdDrKS_7_W-M6uL9dumXuEQo9xS-IMwXKShbcPOofjMN6R8LTamZIorgU2SajQHBs0KEsMQD8NOH75MBoSysZ-WPMFZgkoFTjQ3mUCpXDN2DcX7hvJ2EA4lOq_Nq0j26A_RH9QEmRcPDr-WJHgZX1xtw"/><span class="font-headline-sm text-headline-sm text-on-surface">DevSys // Alex Rivera</span></div><p class="font-body-sm text-body-sm text-on-surface-variant max-w-md">Ingeniero de Sistemas enfocado en diseño de plataformas distribuidas de alto rendimiento, microservicios resilientes y arquitectura cloud nativa.</p></div><div class="inline-flex items-center gap-space-sm px-space-md py-space-xs rounded-full bg-surface-container-high/80"><span class="relative flex h-2.5 w-2.5"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary opacity-75"></span><span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-secondary"></span></span><span class="font-mono-badge text-mono-badge text-secondary font-medium tracking-wide uppercase">Available for hire // Open to remote roles</span></div></div><div class="flex flex-col md:flex-row items-center justify-between gap-space-md pt-space-md"><div class="flex items-center gap-space-md"><a class="inline-flex items-center gap-space-xs font-mono-badge text-mono-badge text-on-surface-variant hover:text-primary transition-colors" href="https://github.com" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-base">terminal</span><span>GitHub</span></a><a class="inline-flex items-center gap-space-xs font-mono-badge text-mono-badge text-on-surface-variant hover:text-primary transition-colors" href="https://linkedin.com" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-base">share</span><span>LinkedIn</span></a><a class="inline-flex items-center gap-space-xs font-mono-badge text-mono-badge text-on-surface-variant hover:text-primary transition-colors" href="mailto:contact@devsys.io"><span class="material-symbols-outlined text-base">alternate_email</span><span>Email</span></a><a class="inline-flex items-center gap-space-xs font-mono-badge text-mono-badge text-on-surface-variant hover:text-primary transition-colors" href="https://leetcode.com" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-base">data_object</span><span>LeetCode</span></a></div><div class="font-mono-code text-body-sm text-outline">© 2024 Alex Rivera. Engineered with high-throughput architecture. All rights reserved.</div></div></div></footer></body></html>
