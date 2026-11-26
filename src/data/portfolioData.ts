@@ -87,9 +87,9 @@ export const PROFILE = {
   summary:
     'Apasionado del ecosistema digital, enfocado en crear soluciones funcionales desde el desarrollo web hasta el análisis de datos. Cuento con dominio en tecnologías frontend y backend (React, JavaScript, Python, HTML5/CSS), bases de datos relacionales (PostgreSQL, Supabase, Neon) y despliegue en la nube (Vercel). Además, integro análisis de negocios con Power BI, automatización con Inteligencia Artificial (modelos locales con Ollama y herramientas en la nube) y creación de contenido multimedia (DaVinci Resolve, Figma). Busco oportunidades donde pueda aportar versatilidad técnica y resolver retos reales.',
   email: 'romero1704p@gmail.com',
-  phone: '+57 3116916597',
+  phone: '+57 3116976597',
   photoUrl: '/richar-profile.jpg',
-  whatsappUrl: 'https://wa.me/573116916597',
+  whatsappUrl: 'https://wa.me/573116976597',
   linkedinUrl: 'https://www.linkedin.com/in/richar-romero-a42bb736a',
   githubUrl: 'https://github.com/estudiantericharromero11a-ops',
   upworkUrl: 'https://www.upwork.com/freelancers/~011d3a81f7b1e8e8a0',
