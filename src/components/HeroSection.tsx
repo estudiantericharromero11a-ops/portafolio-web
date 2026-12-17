@@ -111,7 +111,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
               className="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-lg bg-surface-container-high text-on-surface font-display text-sm font-medium hover:bg-surface-container-highest transition-all duration-150 shadow-sm whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
             >
               <FileText className="w-4 h-4 shrink-0 text-primary" />
-              <span>Descargar Hoja de vida (PDF)</span>
+              <span>Descargar CV (PDF)</span>
             </a>
 
             <a

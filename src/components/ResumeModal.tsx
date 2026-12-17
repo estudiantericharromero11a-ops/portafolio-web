@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Check, Download, Printer, X } from 'lucide-react';
+import { Check, Download, FileText, X } from 'lucide-react';
 import {
   ACADEMIC_BACKGROUND,
   CERTIFICATIONS,
@@ -39,24 +39,6 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
   }, [isOpen, onClose]);
 
   if (!isOpen) return null;
-
-  const handlePrintPdf = () => {
-    const printSheet = printSheetRef.current;
-    const previousScrollTop = printSheet?.scrollTop ?? 0;
-
-    if (printSheet) {
-      printSheet.scrollTop = 0;
-      window.addEventListener(
-        'afterprint',
-        () => {
-          printSheet.scrollTop = previousScrollTop;
-        },
-        { once: true }
-      );
-    }
-
-    window.print();
-  };
 
   const handleDownloadMarkdown = () => {
     const blob = new Blob([MARKDOWN_CV_CONTENT], {
@@ -104,17 +86,17 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
               className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-primary-container text-on-primary-container font-display text-xs font-semibold hover:bg-primary transition-colors"
             >
               <Download className="w-4 h-4" />
-              <span>Descargar Hoja de vida (PDF)</span>
+              <span>Descargar CV (PDF)</span>
             </a>
 
-            <button
-              type="button"
-              onClick={handlePrintPdf}
+            <a
+              href="/certificados-adjuntos.pdf"
+              download="Certificados_Adjuntos_Richar_Romero.pdf"
               className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-primary-container text-on-primary-container font-display text-xs font-semibold hover:bg-primary transition-colors cursor-pointer"
             >
-              <Printer className="w-4 h-4" />
-              <span>Imprimir / Guardar PDF</span>
-            </button>
+              <FileText className="w-4 h-4" />
+              <span>Descargar certificados adjuntos</span>
+            </a>
 
             <button
               type="button"
