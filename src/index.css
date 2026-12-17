@@ -64,16 +64,41 @@
 }
 
 @media print {
+  html,
+  body,
+  #root,
+  #root > div {
+    height: auto !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+  }
+
   body {
     background: #ffffff !important;
     color: #0f172a !important;
   }
+
   .no-print {
     display: none !important;
   }
+
+  .print-dialog-backdrop {
+    position: static !important;
+    inset: auto !important;
+    display: block !important;
+    padding: 0 !important;
+    overflow: visible !important;
+    background: #ffffff !important;
+    backdrop-filter: none !important;
+  }
+
   .print-only-sheet {
     position: static !important;
+    width: auto !important;
+    max-width: none !important;
     max-height: none !important;
+    height: auto !important;
+    min-height: 0 !important;
     overflow: visible !important;
     background: #ffffff !important;
     color: #0f172a !important;

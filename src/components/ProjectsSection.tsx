@@ -70,6 +70,33 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({
                 {project.description}
               </p>
 
+              {(project.contribution || project.outcome) && (
+                <div className="flex flex-col gap-2 rounded-lg bg-surface-container-lowest p-3">
+                  {project.contribution && (
+                    <p className="text-xs text-on-surface-variant">
+                      <span className="font-mono font-semibold text-primary">
+                        APORTE
+                      </span>
+                      <span className="mx-2 text-outline" aria-hidden="true">
+                        ·
+                      </span>
+                      {project.contribution}
+                    </p>
+                  )}
+                  {project.outcome && (
+                    <p className="text-xs text-on-surface-variant">
+                      <span className="font-mono font-semibold text-secondary">
+                        RESULTADO
+                      </span>
+                      <span className="mx-2 text-outline" aria-hidden="true">
+                        ·
+                      </span>
+                      {project.outcome}
+                    </p>
+                  )}
+                </div>
+              )}
+
               <div className="flex flex-wrap gap-1.5">
                 {project.technologies.map((technology) => (
                   <span

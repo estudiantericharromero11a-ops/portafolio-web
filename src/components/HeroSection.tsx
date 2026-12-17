@@ -12,7 +12,6 @@ import { HERO_METRICS, PROFILE, TERMINAL_PRESETS } from '../data/portfolioData';
 
 interface HeroSectionProps {
   onNavigate: (sectionId: string) => void;
-  onOpenResume: () => void;
 }
 
 const metricIconMap = {
@@ -31,7 +30,6 @@ const metricColorMap = {
 
 export const HeroSection: React.FC<HeroSectionProps> = ({
   onNavigate,
-  onOpenResume,
 }) => {
   const [activePresetId, setActivePresetId] = useState<string>(TERMINAL_PRESETS[0].id);
 
@@ -107,14 +105,14 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
               <span>Ver mis proyectos</span>
             </a>
 
-            <button
-              type="button"
-              onClick={onOpenResume}
+            <a
+              href="/hoja-de-vida.pdf"
+              download="Hoja_de_Vida_Richar_Romero.pdf"
               className="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-lg bg-surface-container-high text-on-surface font-display text-sm font-medium hover:bg-surface-container-highest transition-all duration-150 shadow-sm whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
             >
               <FileText className="w-4 h-4 shrink-0 text-primary" />
-              <span>Descargar mi CV (PDF)</span>
-            </button>
+              <span>Descargar Hoja de vida (PDF)</span>
+            </a>
 
             <a
               href="#contacto"

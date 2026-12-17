@@ -71,7 +71,6 @@ export default function App() {
 
           <HeroSection
             onNavigate={handleNavigate}
-            onOpenResume={() => setResumeModalOpen(true)}
           />
 
           <CompetenciesSection

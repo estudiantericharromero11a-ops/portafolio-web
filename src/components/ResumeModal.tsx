@@ -1,12 +1,15 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { Check, Download, Printer, X } from 'lucide-react';
 import {
   ACADEMIC_BACKGROUND,
   CERTIFICATIONS,
   COMPETENCY_PILLARS,
   EXPERIENCE_TIMELINE,
+  IBM_LEARNING_PATHWAY,
+  LANGUAGES,
   MARKDOWN_CV_CONTENT,
   PORTFOLIO_PROJECTS,
+  PERSONAL_STRENGTHS,
   PROFILE,
   RESEARCH_PROJECTS,
 } from '../data/portfolioData';
@@ -18,6 +21,7 @@ interface ResumeModalProps {
 
 export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => {
   const [downloaded, setDownloaded] = useState(false);
+  const printSheetRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     if (!isOpen) return;
@@ -37,6 +41,20 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
   if (!isOpen) return null;
 
   const handlePrintPdf = () => {
+    const printSheet = printSheetRef.current;
+    const previousScrollTop = printSheet?.scrollTop ?? 0;
+
+    if (printSheet) {
+      printSheet.scrollTop = 0;
+      window.addEventListener(
+        'afterprint',
+        () => {
+          printSheet.scrollTop = previousScrollTop;
+        },
+        { once: true }
+      );
+    }
+
     window.print();
   };
 
@@ -58,13 +76,14 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-surface-container-lowest/85 backdrop-blur-md"
+      className="print-dialog-backdrop fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-surface-container-lowest/85 backdrop-blur-md"
       role="dialog"
       aria-modal="true"
       aria-labelledby="cv-modal-title"
       onClick={onClose}
     >
       <div
+        ref={printSheetRef}
         className="print-only-sheet w-full max-w-4xl max-h-[90vh] overflow-y-auto bg-surface-container-low rounded-2xl border border-outline-variant/30 shadow-2xl flex flex-col"
         onClick={(e) => e.stopPropagation()}
       >
@@ -79,6 +98,15 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
+            <a
+              href="/hoja-de-vida.pdf"
+              download="Hoja_de_Vida_Richar_Romero.pdf"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-primary-container text-on-primary-container font-display text-xs font-semibold hover:bg-primary transition-colors"
+            >
+              <Download className="w-4 h-4" />
+              <span>Descargar Hoja de vida (PDF)</span>
+            </a>
+
             <button
               type="button"
               onClick={handlePrintPdf}
@@ -232,11 +260,13 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
                   <p className="text-on-surface-variant print:text-slate-700">
                     {role.summary}
                   </p>
-                  <ul className="list-disc pl-5 text-on-surface-variant print:text-slate-700 flex flex-col gap-1">
-                    {role.highlights.map((highlight, index) => (
-                      <li key={index}>{highlight}</li>
-                    ))}
-                  </ul>
+                  {role.highlights.length > 0 && (
+                    <ul className="list-disc pl-5 text-on-surface-variant print:text-slate-700 flex flex-col gap-1">
+                      {role.highlights.map((highlight, index) => (
+                        <li key={index}>{highlight}</li>
+                      ))}
+                    </ul>
+                  )}
                 </div>
               ))}
             </section>
@@ -263,6 +293,12 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
                   <p className="text-xs text-on-surface-variant print:text-slate-700 mt-1">
                     {project.description}
                   </p>
+                  {(project.contribution || project.outcome) && (
+                    <p className="text-xs text-on-surface-variant print:text-slate-700 mt-1">
+                      {project.contribution && `Aporte: ${project.contribution}. `}
+                      {project.outcome && `Resultado: ${project.outcome}.`}
+                    </p>
+                  )}
                   <p className="text-xs text-on-surface-variant print:text-slate-600 mt-1">
                     {project.technologies.join(' · ')}
                   </p>
@@ -290,10 +326,26 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
                   <p className="text-xs text-on-surface-variant print:text-slate-700 mt-1">
                     {project.summary}
                   </p>
+                  <p className="text-xs text-on-surface-variant print:text-slate-700 mt-1">
+                    Rol: {project.role} · Evaluación: {project.score} ·{' '}
+                    {project.nextMilestone}
+                  </p>
                 </div>
               ))}
             </section>
           )}
+
+          <section className="flex flex-col gap-3">
+            <h4 className="font-mono text-xs font-bold uppercase tracking-wider text-primary print:text-sky-700">
+              Idiomas y competencias personales
+            </h4>
+            <p className="text-xs text-on-surface-variant print:text-slate-700">
+              {LANGUAGES.map((language) => `${language.name}: ${language.level}`).join(' · ')}
+            </p>
+            <p className="text-xs text-on-surface-variant print:text-slate-700">
+              {PERSONAL_STRENGTHS.join(' · ')}
+            </p>
+          </section>
 
           <section className="flex flex-col gap-3 pt-1">
             <div>
@@ -310,6 +362,9 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
                 Semestres 1.º–{ACADEMIC_BACKGROUND.completedSemesters}.º completados;
                 {' '}{ACADEMIC_BACKGROUND.currentSemester}.º en curso.
               </p>
+              <p className="text-xs text-on-surface-variant print:text-slate-600 mt-1">
+                Graduación estimada: {ACADEMIC_BACKGROUND.estimatedGraduation}.
+              </p>
             </div>
           </section>
 
@@ -318,10 +373,21 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
               <h4 className="font-mono text-xs font-bold uppercase tracking-wider text-primary print:text-sky-700 mb-2">
                 Certificaciones y cursos
               </h4>
+              <p className="text-xs text-on-surface-variant print:text-slate-700 mb-2">
+                Ruta IBM SkillsBuild: {IBM_LEARNING_PATHWAY}
+              </p>
               <ul className="text-xs text-on-surface-variant print:text-slate-700 flex flex-col gap-1">
                 {CERTIFICATIONS.map((cert) => (
-                  <li key={cert.id}>
-                    • {cert.name} ({cert.issuer})
+                  <li key={cert.id} className="flex flex-wrap gap-x-1">
+                    <span>• {cert.name} ({cert.issuer})</span>
+                    <a
+                      href={cert.credentialUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-primary print:text-sky-700 hover:underline"
+                    >
+                      Ver credencial
+                    </a>
                   </li>
                 ))}
               </ul>

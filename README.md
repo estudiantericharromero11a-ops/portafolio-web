@@ -22,7 +22,7 @@ npm run preview
 
 ## Contenido
 
-- Perfil, habilidades, proyectos, formación e investigación: `src/data/portfolioData.ts`.
+- Perfil, experiencia, habilidades, proyectos, formación, idiomas, certificaciones e investigación: `src/data/portfolioData.ts`.
 - Retrato: `public/richar-profile.jpg`.
 - Logo y favicon: `src/components/DevSysLogo.tsx` y `public/favicon.svg`.
 - El CV en pantalla, PDF y Markdown utiliza los mismos datos del perfil.
